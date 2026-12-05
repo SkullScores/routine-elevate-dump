@@ -1,0 +1,110 @@
+DAILY BRIEF — Saturday, 5 December 2026
+(Covers roughly 1–4 Dec. Heads-up: 4 Dec was a slow day for confirmed news. Many "new model" claims online (MiniMax M4, Qwen4, MedGemma 2, Gemini 4 Live, GPT-6.2) showed up only on aggregator sites with no official source, so I left them out.)
+
+==================================================
+PART 1 — TOP 3 AI STORIES
+==================================================
+
+1) AMAZON RELEASES "ERGO", ITS FIRST OPEN-WEIGHT AI MODEL, BUILT FOR CODING AGENTS
+What shipped: On 1 Dec Amazon published the weights of Ergo, a 1.1-trillion-parameter model built for coding and long-running agent tasks. Anyone can download it from Hugging Face, use it commercially under Amazon's licence, and plug it into Claude Code, Codex, OpenCode or Kiro. On Bedrock it outputs about 400 tokens per second.
+In plain English: Amazon gave away the "brain file" of a strong coding AI. You can run it yourself or rent it cheaply instead of paying for a closed model.
+Why it matters for you: You can build a "junior developer agent" product (for example, an agent that fixes bugs in a small business's website, or writes tests for student projects) at a fraction of what a closed API would cost.
+Try it: use Ergo inside OpenCode (free and open-source) via OpenRouter or Bedrock credits, and compare it with Kimi K3.1 Pro, which independent coverage says beats Ergo on DeepSWE and Terminal-Bench.
+Words to learn: open-weights vs open-source; Mixture-of-Experts (MoE: 1.1T total parameters, ~55B active per token); vLLM / SGLang; SWE-bench / Terminal-Bench; agentic coding; fine-tuning.
+Links:
+- https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/
+- https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system
+- https://www.aboutamazon.com/md/amazon-ergo
+- YouTube: https://www.youtube.com/results?search_query=Amazon+Ergo+open+weights+model
+
+2) BIG TECH (OPENAI, ANTHROPIC, GOOGLE, APPLE AND OTHERS) URGES AN IMMEDIATE SWITCH TO POST-QUANTUM ENCRYPTION
+What shipped: On 2–3 Dec, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle signed a joint statement urging a fast move to post-quantum cryptography (PQC). It followed NSA guidance, and Anthropic said its models found a theoretical weakness in lattice cryptography. Anthropic says the weakness has no practical, real-world effect on today's systems.
+In plain English: Future quantum computers (and AI-assisted math) could break today's encryption, so the industry is saying "upgrade the locks now, before data stolen today gets decrypted later."
+Why it matters for you: A "PQC readiness" scanner for repos and websites (flag RSA/ECDH, suggest NIST replacements) is a real gap, and few people understand it.
+Words to learn: PQC; harvest-now-decrypt-later; lattice cryptography; ML-KEM (Kyber), ML-DSA (Dilithium); crypto-agility; hybrid key exchange.
+Links:
+- https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/
+- YouTube: https://www.youtube.com/results?search_query=post+quantum+cryptography+explained
+
+3) OPENAI'S "DOTS", ALWAYS-ON PERSONAL AGENTS, START REACHING CHEAPER PLANS
+What shipped: OpenAI is testing Dots with a small group of $20/month Plus users. Before this they were only on Pro, Business Premium and Enterprise, and Business Standard has had them since 19 Nov. The update adds iOS widgets and Shortcuts, iMessage/RCS, notification replies, and GPT-6.1 Terra support. Salesforce CRM also now runs inside ChatGPT through an MCP server.
+In plain English: AI that works in the background and comes to you with results, instead of waiting for a prompt.
+Why it matters for you: Build a niche proactive agent (e.g. an internship-portal watcher that emails students daily) with free tools: n8n or GitHub Actions + a free-tier LLM + Gmail.
+Words to learn: proactive/ambient agents; MCP (Model Context Protocol); least-privilege permissions; human-in-the-loop.
+Links:
+- https://openai.com/index/introducing-dots/
+- https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-month-plus-tier/
+- https://www.tomsguide.com/ai/openai-just-launched-dots-heres-why-most-chatgpt-users-cant-try-them-yet
+- YouTube: https://www.youtube.com/results?search_query=OpenAI+Dots+agents+ChatGPT
+
+==================================================
+PART 2 — TOP 3 GEOPOLITICAL STORIES
+==================================================
+
+1) IRAN SAYS THREE MORE TANKERS HIT MINES IN THE STRAIT OF HORMUZ
+What happened: On 4 Dec, Iran's IRGC navy said three tankers hit mines, causing fires and explosions (Reuters and AP; neither could independently verify it, and a US official said the strait is open). It's part of the 2026 Hormuz crisis, and since about 20% of the world's oil passes through the strait, it feeds into oil prices, shipping insurance and inflation.
+Why it matters for you: It teaches chokepoints, energy security, maritime law and "dark fleet" sanctions evasion.
+Factoid: About a fifth of the world's oil flows through a strait about 33 km wide at its narrowest.
+Links:
+- https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/
+- https://www.dailyherald.com/2026/12/04/iran-tankers-mines-strait-of-hormuz-mideast-news/
+- https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+
+2) EUROPE HARDENS AGAINST RUSSIA: ESTONIA SHUTS ITS ROAD BORDER AND A STRIKE HITS THE UK ENVOY'S HOME IN KYIV
+What happened: From 1 Dec, Estonia closed all road crossings with Russia for at least six months, citing a foiled sabotage plot against its defence makers. The same day, a big Russian strike killed six people across Ukraine and lightly damaged the UK ambassador's residence in Kyiv, and the UK summoned Russia's envoy.
+Why it matters for you: It teaches hybrid warfare, NATO's eastern flank, and Article 4 vs Article 5.
+Factoid: With Finland's border shut since 2023, almost the whole northern EU–Russia land border is now closed to road traffic. Rail at Narva is still open.
+Links:
+- https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift
+- https://kyivindependent.com/estonia-closes-road-border-crossings-with-russia-citing-growing-sabotage-campaign/
+- https://www.itv.com/news/2026-12-01/uk-ambassador-residence-in-kyiv-damaged-as-russia-bombards-ukraine
+
+3) US AND MEXICO RACE FOR AN INTERIM TRADE DEAL AS THE USMCA ERA WOBBLES
+What happened: Newsletters report the US and Mexico are close to an interim deal, but no final agreement is confirmed. USTR Greer is aiming for year-end after the US declined in July to renew USMCA, which moved it to annual reviews. US–Canada talks have collapsed, Brazil is reportedly eyeing its own deal with Canada, and Section 232 tariffs on steel, aluminium and autos are the sticking point.
+Why it matters for you: It teaches near-shoring and friend-shoring, and where manufacturing (and startup opportunity) is moving.
+Factoid: USMCA doesn't die without renewal. It stays in force for 10 more years with annual reviews, so it's leverage, not exit.
+Links:
+- https://www.csis.org/analysis/what-would-interim-us-mexico-trade-deal-actually-involve
+- https://www.chathamhouse.org/2026/07/us-refusal-renew-usmca-trade-deal-brings-uncertainty-mexico-treaty-far-dead
+- https://news.bloomberglaw.com/international-trade/us-decides-against-renewing-usmca-shifting-to-rolling-talks
+
+Watch: Northern Cyprus parliamentary election on 6 Dec.
+
+==================================================
+PART 3 — LINKEDIN POST (ready to paste)
+==================================================
+THEME: "AI stopped waiting for us to ask."
+
+This week, AI quietly stopped waiting for us to ask it things. 🤖
+
+I'm a student builder, and I track AI news every morning so I can build with it, not just read about it. Here's what stood out this week, and what I'd build with it:
+
+1️⃣ Amazon open-sourced "Ergo", a 1.1T-parameter coding model
+Anyone can download the weights and plug them into coding agents.
+→ What I'd build: an agent that writes tests for every student's GitHub project before submission. Open models make this nearly free to run.
+
+2️⃣ OpenAI, Anthropic, Google, Apple and others jointly urged the world to switch to post-quantum encryption
+AI is now strong enough to help find weaknesses in crypto math. The message is "upgrade the locks now."
+→ What I'd build: a free scanner that flags old encryption (RSA/ECDH) in a repo and suggests NIST post-quantum replacements (ML-KEM).
+
+3️⃣ OpenAI is bringing "Dots", always-on agents, to cheaper ChatGPT plans
+AI is moving from chatbot to proactive assistant.
+→ What I'd build: a "placement-season agent" that scans internship portals daily and emails matching roles to students, with free tools (GitHub Actions + a free-tier LLM + Gmail).
+
+🌍 Today's 3 geopolitical takeaways:
+• About a fifth of the world's oil passes through the Strait of Hormuz, only about 33 km wide at its narrowest. A few mines can move petrol prices worldwide.
+• With Estonia closing its road border this week and Finland's shut since 2023, almost the whole northern EU–Russia land border is now closed to cars.
+• The US didn't "exit" USMCA. Without renewal it stays in force for 10 more years with annual reviews, so it's leverage, not divorce.
+
+My takeaway: the gap between "big tech can do this" and "a student with a laptop can do this" is shrinking every week. The edge now is knowing what to build.
+
+Which of these would you build first? 👇
+
+#AI #StudentBuilder #BuildInPublic #OpenSource #AIAgents #Startups #Geopolitics #LearningInPublic
+
+BONUS IDEAS:
+- Daily Digest Agent (GitHub Actions cron + LLM API + Gmail), ₹0 cost
+- PQC Checker CLI (scan repos for RSA/ECDSA/DH, output a migration checklist)
+- Open-Model Coding Tutor (OpenCode + open-weights model, explains errors in the student's own language)
+- Chokepoint Tracker dashboard (oil prices + Hormuz/Red Sea/Malacca news)
