@@ -1,0 +1,121 @@
+DAILY BRIEF — Wednesday, 9 December 2026
+(Covers roughly 7–8 Dec. Several "new model" claims online, such as Google "Nano Banana 3", showed up only on aggregator sites with no official source, so I left them out. Some claims below rely on company figures, and I've marked those.)
+
+==================================================
+PART 1 — TOP 3 AI STORIES
+==================================================
+
+1) META RELEASES MUSE EMBER 1.1: A CHEAP "WORKER" MODEL THAT'S FREE UNTIL 15 DEC
+What shipped: On 8 Dec Meta released Muse Ember 1.1, an update to its smallest, cheapest model. It's free to use until 11:59pm PT on 15 Dec through the Meta Model API, OpenRouter, Vercel and OpenCode. After that it costs $0.07 per million input tokens and $0.35 per million output tokens, 30% cheaper than 1.0. Meta says it costs about half as much per task and is better at coding and agent work. One outlet reports an Artificial Analysis Intelligence Index score of about 41, up from about 34, but I couldn't confirm that number directly.
+In plain English: Meta made a small, fast, very cheap AI that's meant for repetitive jobs. A smarter "boss" model plans the work and hands the repetitive steps to Ember. For one week it costs nothing.
+Why it matters for you: This is the best free week of the month for prototyping something that makes a lot of AI calls. Build a "planner + worker" agent: an expensive model breaks the job into steps, and Ember runs hundreds of cheap steps. Startup idea: a bulk lead-research or resume-screening tool where most calls go to Ember, so costs stay under a rupee per user.
+Try it today: create an OpenRouter key, set the model to muse-ember-1.1, and run 1,000 classification or extraction calls on a dataset you care about before the 15 Dec deadline.
+Words to learn: orchestrator–subagent pattern; cost-per-task vs cost-per-token; prompt caching / cached input tokens; long-context premium; Artificial Analysis Intelligence Index; proprietary (closed-weights) vs open-weights; model routing.
+Links:
+- https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/
+- https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half
+- https://x.com/AIatMeta/status/2130332900449001661
+- YouTube: https://www.youtube.com/results?search_query=Meta+Muse+Ember+1.1
+
+2) COHERE OPEN-SOURCES TRANSCRIBE 2 + A TINY 450M "NANO" SPEECH-TO-TEXT MODEL
+What shipped: On 7 Dec Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M) as open-weight speech recognition models on Hugging Face under Apache 2.0, a free commercial licence. They support 14 languages and give word-level timestamps, language detection, and a choice of verbatim or clean transcripts. Cohere says Nano matches the original Transcribe's accuracy at a quarter of the size and can run on laptops without a GPU and on phones. Reported English word error rates are about 4.4–5.0% for Transcribe 2 and about 5.2–5.8% for Nano; sources disagree on the exact figures.
+In plain English: A free, top-tier "voice to text" engine small enough to run on your own laptop or phone. Your audio never has to leave your device, and you pay nothing per minute.
+Why it matters for you: Speech-to-text is the first step of most voice-AI products. With it free and running on-device, you can build privacy-first products with no API bill. Project ideas: a lecture-to-notes app that turns class recordings into timestamped notes and flashcards offline; a meeting-minutes bot for college clubs; a voice-journal app that keeps your data private. Startup angle: on-device transcription for clinics or lawyers, who can't send audio to the cloud.
+Try it: pip install transformers, load CohereLabs/cohere-transcribe-2.0-nano, transcribe a 10-minute lecture, then pass the text to Muse Ember (free this week) to summarise it.
+Words to learn: ASR (automatic speech recognition); WER (word error rate); RTFx (real-time factor); on-device / edge inference; quantization (int8/int4); diarization (working out who spoke when); Open ASR Leaderboard; Apache 2.0 licence.
+Links:
+- https://cohere.com/blog/transcribe-2
+- https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+- https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+- YouTube: https://www.youtube.com/results?search_query=Cohere+Transcribe+2+open+source+speech+recognition
+
+3) ANTHROPIC BANS USING CLAUDE TO INVENT NEW WAYS TO BREAK ENCRYPTION
+What shipped: From 8 Dec, Anthropic's usage policy bans all customers, including vetted security researchers in its Cyber Verification Program, from using Claude to develop new or improved attacks on widely used cryptography. That covers today's algorithms, their post-quantum replacements, and the hard math problems they rely on. Normal work is still allowed: adding encryption to apps, fixing crypto bugs, upgrading old ciphers. The policy follows this year's AI-found weaknesses in crypto schemes, such as Anthropic's July finding in the post-quantum signature HAWK. Separately, Chinese lab MiniMax is holding back the open weights of its new M4 model, and the FT reports the NSA has denied that it asked labs to pause this research.
+In plain English: AI has become good enough at advanced math that labs now treat "find new ways to crack encryption" like a dangerous capability, much like bio-weapon help, and are locking it down.
+Why it matters for you: AI safety policy is becoming a product constraint you have to design around. It's also a growing market: companies need help moving to post-quantum crypto and checking that their AI use follows each lab's rules. Project ideas: a "crypto-agility" checker that scans a codebase for RSA/ECDH/old TLS and suggests ML-KEM/ML-DSA replacements (still allowed under the policy, since it's defensive); or a tool that compares the usage policies of OpenAI, Anthropic, Meta and Google for a given use case.
+Words to learn: AUP (acceptable use policy); dual-use capability; cryptanalysis; post-quantum cryptography (PQC); ML-KEM / ML-DSA; HAWK signature scheme; responsible disclosure; open-weights release staging.
+Links:
+- https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826
+- https://interestingengineering.com/ai-robotics/anthropic-claude-cryptography-restrictions
+- https://www.minimax.io/blog/practical-cryptanalysis-with-minimax-cyber
+- YouTube: https://www.youtube.com/results?search_query=AI+breaking+encryption+post+quantum+cryptography+explained
+
+Also notable: Salesforce has reportedly launched "Agent Identity" and "Agent Memory", which give AI agents their own credentials, and Roblox's AI game-creation tool "Build" is rolling out to age-verified US players aged 9 and older. Neither is verified from a primary source.
+
+==================================================
+PART 2 — TOP 3 GEOPOLITICAL STORIES
+==================================================
+
+1) TRUMP THREATENS TO CUT UKRAINE AID AND PULL OVERSEAS TROOPS IF THE US GOVERNMENT SHUTS DOWN ON FRIDAY
+What happened: On 7 Dec Trump posted that if Congress misses Friday's (11 Dec) funding deadline, the US would move troops from Asia, Europe and Africa and stop all foreign aid, including to Ukraine. The WSJ reported a draft Pentagon memo to halt intelligence sharing, logistics and munitions for Ukraine. Democrats are using the deadline to push for winding down the Iran war. Analysts doubt it can all be carried out, since US law bars keeping troops in Europe below 76,000 for more than 45 days without consulting Congress.
+How it affects the world: Ukraine's battlefield intelligence, Europe's security planning and NATO's credibility could all be caught up in a US budget fight.
+Why it matters for you: It's a textbook case of how domestic politics drives foreign policy, and of "coercive bargaining" (using a threat as leverage). Follow it through Friday to see whether the threat is real or a negotiating tactic.
+Factoid: US law (the NDAA) blocks the Pentagon from keeping US troops in Europe below 76,000 for more than 45 days without consulting Congress, so a president can't simply "bring everyone home" on a whim.
+Words to learn: continuing resolution (CR); appropriations; NDAA; force posture; intelligence sharing; coercive diplomacy.
+Links:
+- https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid
+- https://www.usnews.com/news/national-news/articles/2026-12-08/trump-threatens-to-pull-overseas-troops-foreign-aid-if-government-shuts-down
+- https://united24media.com/world/trump-threatens-to-cut-ukraine-aid-and-pull-us-troops-from-europe-if-government-shuts-down-25035
+
+2) THE EU SAYS IT'S READY FOR UKRAINE PEACE TALKS WITH RUSSIA, AND "THE NEXT MOVE IS MOSCOW'S"
+What happened: On 7 Dec the European Commission said Europe is ready to join peace negotiations with Russia, after a 5 Dec joint statement with NATO, Ukraine and five European countries calling for four-way talks (Ukraine, Russia, the US and Europe). Politico reports allies agreed a framework to ease sanctions gradually if Russia complies with a deal. The Kremlin says no new round of talks is agreed before New Year.
+How it affects the world: Europe is moving from "backing Ukraine" to "having a seat at the table", which matters even more if US support becomes uncertain (see story 1).
+Why it matters for you: It teaches how wars end: through sequencing, conditionality and who gets a seat. Gradual sanctions relief tied to compliance is a pattern worth recognising.
+Factoid: The EU is now on its 22nd sanctions package against Russia, so "phased sanctions relief" means unwinding one of the largest sanctions programmes in history, piece by piece.
+Words to learn: conditionality; snapback sanctions; envoy-level talks; security guarantees; ceasefire vs armistice vs peace treaty.
+Links:
+- https://united24media.com/war-in-ukraine/europe-says-it-is-ready-to-negotiate-with-russia-now-moscow-must-respond-25018
+- https://unn.ua/en/news/the-eu-has-stated-its-readiness-for-peace-talks-the-next-step-must-come-from-russia
+- https://piqmarkets.com/story/eu-says-it-is-ready-for-ukraine-peace-talks-awaits-russia
+
+3) ISRAEL: GADI EISENKOT FORMS A GOVERNMENT AND FACES A CONFIDENCE VOTE TO REPLACE NETANYAHU THIS WEEK
+What happened: Former army chief Gadi Eisenkot has announced he formed a coalition and will put it to a Knesset confidence vote within days, before his mandate runs out. Without the ultra-Orthodox parties he may have to rely on Arab parties to back a minority government. Netanyahu is calling for a unity government, and Eisenkot refuses to serve with him.
+How it affects the world: A change of leader in Israel during the Iran war and the Gaza crisis could shift Israel's war aims, its relations with the US, and the region's diplomacy.
+Why it matters for you: It's a live lesson in parliamentary coalition math, which works differently from presidential systems like the US.
+Factoid: A Knesset confidence vote doesn't strictly need 61 of 120 seats. It needs more "yes" than "no" votes, so abstentions and absences can make a minority government possible.
+Words to learn: Knesset; confidence vote; minority government; kingmaker parties; caretaker government.
+Links:
+- https://axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu
+- https://scmp.com/news/world/middle-east/article/3376782/eisenkot-races-ahead-israel-pm-bid-after-torpedo-attempt-backfires
+- https://openthemagazine.com/world/explained-can-gadi-eisenkot-unseat-benjamin-netanyahu
+
+Watch: the 11 Dec US funding deadline; Eisenkot's confidence vote; the G20 leaders' summit at Doral, Miami on 14–15 Dec (likely another Trump–Xi meeting).
+
+==================================================
+PART 3 — LINKEDIN POST (ready to paste)
+==================================================
+THEME: "Free week, tiny models, locked doors: AI is getting cheaper and more controlled."
+
+AI got cheaper, smaller and more controlled in the same 48 hours. 🧠
+
+I'm a student builder, and every morning I read the AI news so I can build with it, not just scroll past it. Here's what stood out, and what I'd build with each:
+
+1️⃣ Meta's Muse Ember 1.1 is FREE until 15 Dec (then $0.07 per million tokens)
+It's a small "worker" model: a smart model plans, and Ember does the repetitive steps.
+→ What I'd build: a resume-screening agent for college placement cells, where 95% of the calls go to the cheap model and costs stay near zero.
+
+2️⃣ Cohere open-sourced Transcribe 2, and a 450M "Nano" version that runs on a laptop
+Top-tier speech-to-text in 14 languages, Apache 2.0, no GPU needed.
+→ What I'd build: an offline "lecture → notes + flashcards" app. Your audio never leaves your device, and it costs nothing per minute.
+
+3️⃣ Anthropic banned using Claude to invent new attacks on encryption
+AI got good enough at math that "cracking crypto" is now treated as a dual-use capability.
+→ What I'd build: a defensive crypto-agility checker that flags old RSA/ECDH in a codebase and suggests post-quantum replacements (ML-KEM).
+
+🌍 Today's 3 geopolitical takeaways:
+• A US president can't just "bring the troops home" from Europe: US law blocks keeping troops there below 76,000 for more than 45 days without consulting Congress.
+• The EU is on its 22nd sanctions package against Russia, so any peace deal would mean unwinding one of the largest sanctions regimes ever, step by step.
+• In Israel, a confidence vote doesn't strictly need 61 of 120 seats, just more "yes" than "no". Abstentions can make a minority government possible.
+
+My takeaway: tiny open models + a free week + clear rules = the cheapest moment ever to ship a real AI product as a student. The edge isn't access anymore. It's knowing what to build, and building it responsibly.
+
+What would you build with a free week of AI? 👇
+
+#AI #StudentBuilder #BuildInPublic #OpenSource #SpeechAI #AIAgents #Startups #Geopolitics #LearningInPublic
+
+BONUS IDEAS:
+- Lecture2Notes: Transcribe 2 Nano + Muse Ember (free this week). Offline transcription, then summary and flashcards in Anki format.
+- Free-Week Benchmark: run the same 200 tasks on Ember 1.1 vs other cheap models and post the cost/quality table on LinkedIn. That's great proof-of-work content.
+- Club Minutes Bot: record → transcribe → action items → Google Doc, entirely on free tiers.
+- PQC Readiness Scanner: a GitHub Action that flags quantum-vulnerable crypto in pull requests.
+- Geopolitics flashcards: turn each day's "factoid" into a spaced-repetition deck.
