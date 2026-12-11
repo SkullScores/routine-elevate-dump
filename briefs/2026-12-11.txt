@@ -1,0 +1,160 @@
+DAILY BRIEF — FRIDAY, 11 DECEMBER 2026
+(Covers roughly 9–11 Dec. Where a story is a little older than 24h, I've flagged it and included it because you can act on it today.)
+NOTE: The email could not be sent because Gmail needs you to sign in again (claude.ai > Settings > Connectors > Gmail).
+
+=====================================================
+PART 1 — TOP 3 AI STORIES
+=====================================================
+
+1) GOOGLE TAKES ITS GEMINI WORK AGENT GLOBAL AND LAUNCHES "MINIS", WITH CLAUDE INSIDE (announced 9–10 Dec)
+
+What shipped: Google is rolling out its Gemini Agent across Google Workspace, starting with Business Starter, Standard and Plus customers and reaching more plans over the coming weeks. It also added "Minis": small, specialised AI agents. A team Mini can get its own email address, Drive and Calendar, so it works like a digital coworker. Admins can now pick Anthropic's Claude Opus 5.5 / Sonnet 5.5 as the model behind it, and OpenAI models go into preview next week.
+
+In plain terms: Google is turning AI from a chat box into a coworker with its own login. Instead of you asking it questions, you give it a job, like "triage the team inbox and book the meetings", and it does the work with its own account.
+
+Why it matters to you: Agents with their own "identity" are where business software is heading, and most small businesses won't know how to set them up. You could productise that: a "Mini-as-a-service" setup for local shops, clubs or college societies (one Mini for the inbox, one for invoices, one for scheduling), or document 5 ready-made Mini templates and sell or share them.
+Note: personal Google One and Education accounts aren't included yet, so to try it you'd need a Business Workspace trial.
+
+Words to learn: agentic AI, agent identity / non-human identity (NHI), least-privilege access, multi-model orchestration, model routing, human-in-the-loop (HITL), tool use / function calling.
+
+Links:
+- VentureBeat: https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees
+- Android Authority: https://www.androidauthority.com/gemini-agents-minis-google-workspace-3744493/
+- How-to guide: https://felloai.com/gemini-minis/
+- YouTube: https://www.youtube.com/results?search_query=Gemini+Minis+Workspace+agent
+
+-----------------------------------------------------
+
+2) META'S MUSE EMBER 1.1: A 30% CHEAPER MODEL, FREE UNTIL 15 DEC (released 8 Dec, so a bit older than 24h, but the free window is time-limited)
+
+What shipped: Meta released Muse Ember 1.1, an update to its low-cost model. It costs $0.07 per million input tokens and $0.35 per million output tokens, 30% less than version 1.0, and cached input costs about $0.002 per million tokens. It is free on the Meta Model API and Muse Code until 15 December. (These figures come from secondary coverage, and independent benchmarks are still pending.)
+
+In plain terms: the price of "good enough" AI keeps falling fast. For a fraction of a cent, a model like this can read and summarise a long document.
+
+Why it matters to you: Cheap models are what make a bootstrapped AI product profitable. Use the free days this weekend to build and test something that makes lots of calls, like a bulk review/feedback classifier, a resume-to-job matcher, or a "summarise every lecture PDF" pipeline, and measure the cost per user before you commit to any one provider.
+
+Words to learn: tokens, cost per million tokens (input vs. output), prompt caching, inference cost, small language model (SLM), price-performance frontier, unit economics, LLM gateway / router.
+
+Links:
+- The Next Web: https://thenextweb.com/news/meta-muse-ember-1-1-price-cut-business-tasks
+- Pricing breakdown: https://www.datastudios.org/post/meta-muse-ember-1-1-api-pricing-0-07-input-0-35-output-30-percent-cheaper
+- YouTube: https://www.youtube.com/results?search_query=Meta+Muse+Ember+1.1
+
+-----------------------------------------------------
+
+3) KAKAO OPEN-SOURCES A 1.3B "OMNI" MODEL THAT RUNS ON YOUR PHONE (announced 11 Dec), plus Cohere's free speech model
+
+What shipped: Korea's Kakao open-sourced Kanana-2-o-1.3b on Hugging Face. It is a small "omnimodal" model that takes text, images and audio and is designed to run on-device. Kakao says it was tested on 52 benchmark items and scored highest among the compared models on Korean image and audio tasks (74.1 and 65.6 on average).
+Related: on 7 Dec, Cohere released Transcribe 2, an open-weight speech-to-text model under the Apache 2.0 licence. The 2B version is #1 on Hugging Face's Open ASR Leaderboard according to Cohere's own runs, and a 450M "Nano" version is small enough for a laptop.
+
+In plain terms: AI that can see and hear is shrinking enough to run on your phone or laptop for free, without sending your data to the cloud.
+
+Why it matters to you: Free, private, offline AI opens up projects that cloud APIs make expensive. For example: an offline lecture recorder that transcribes and summarises (Transcribe 2 Nano plus a small LLM), a voice notes app for people with patchy internet, or a regional-language accessibility tool. Weights under Apache 2.0 can be used commercially. Check Kakao's own licence before you build on Kanana.
+
+Words to learn: on-device / edge AI, omnimodal / multimodal, parameters (1.3B, 450M), open weights vs. open source, quantization (GGUF, 4-bit), ASR (automatic speech recognition), WER (word error rate), RTFx (real-time factor).
+
+Links:
+- Kakao (EDAILY): https://en.edaily.co.kr/news/eda202612115200
+- Kakao Kanana on Hugging Face: https://huggingface.co/kakaocorp
+- Cohere Transcribe 2 (TechCrunch): https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+- YouTube: https://www.youtube.com/results?search_query=Cohere+Transcribe+2+open+source
+
+Also worth a glance: Alibaba's Qwen4-35B-A3B (Apache 2.0, 1M-token context, text/image/video input) is still the most-discussed open model of the month: https://huggingface.co/blog/qwen4
+
+=====================================================
+PART 2 — TOP 3 GEOPOLITICAL STORIES
+=====================================================
+
+1) NETANYAHU IS OUT: GADI EISENKOT SWORN IN AS ISRAEL'S PRIME MINISTER (10 Dec)
+
+What happened: The Knesset (Israel's parliament) approved Gadi Eisenkot's government 58–50, ending Benjamin Netanyahu's time as prime minister. It is a minority coalition of centrist, right-wing, left-wing and ultra-Orthodox parties, and it passed only because the Arab party Ra'am voted in favour. Avigdor Lieberman becomes defence minister, and Yair Golan replaces Itamar Ben-Gvir at national security. This could shift Israel's approach to the Iran war, Gaza and its relationship with the US.
+
+Why it matters to you: It's a live lesson in how parliamentary systems work: a government can take office without a majority (61 of 120 seats) when its opponents can't unite against it.
+Factoid: Israel's new government passed with only 58 votes out of 120. It took office without a majority, with help from abstentions and an Arab party crossing over.
+
+Links:
+- Al Jazeera: https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
+- NPR explainer: https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government
+- YouTube: https://www.youtube.com/results?search_query=Eisenkot+sworn+in+prime+minister
+
+-----------------------------------------------------
+
+2) PUTIN'S YEAR-END PRESS CONFERENCE: NUCLEAR BOASTS, NO END DATE FOR THE WAR (10 Dec)
+
+What happened: In a four-hour televised "Direct Line" event, Putin claimed Russia has far more battlefield (tactical) nuclear weapons than NATO, said his forces are advancing in Ukraine, warned Europe of "appropriate action", and gave no timeline for ending the nearly five-year war. He also called the economy "stable" despite projected inflation of 7.7%. For the world, this points to no near-term ceasefire, continued pressure on Europe's defence budgets, and sanctions staying in place.
+
+Why it matters to you: You can learn to separate signalling (messages aimed at a domestic or foreign audience) from policy.
+Factoid: Putin's annual "Direct Line" mixes a press conference with a public phone-in. It runs about 4 hours, and analysts read it as a message to Russians as much as to the West.
+
+Links:
+- NPR: https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference
+- Moscow Times live blog: https://www.themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494
+- YouTube: https://www.youtube.com/results?search_query=Putin+year+end+press+conference+2026
+
+-----------------------------------------------------
+
+3) STRAIT OF HORMUZ STILL ALMOST SHUT; IRAN CLAIMS IT DOWNED A US DRONE (ongoing; latest on 11 Dec)
+
+What happened: The Strait of Hormuz, the chokepoint that roughly a fifth of the world's oil normally passes through, is effectively closed as the US–Iran war continues. Iran says it stays shut until seven conditions are met. IMF PortWatch counted 2 ship transits on 6 Dec, against about 85 a day before the crisis. On 11 Dec, Iran claimed it shot down a US drone over Qeshm Island (not independently confirmed). This keeps energy prices and shipping costs high and adds to inflation: US inflation was 3.7% in November.
+Also today: US government funding runs out at midnight tonight (11 Dec), and a shutdown starts 12 Dec unless Congress acts.
+
+Why it matters to you: Hormuz shows how one narrow stretch of water can drive the world's fuel, food and inflation, which is the core idea behind "chokepoint geopolitics".
+Factoid: Before the crisis, about 85 ships a day passed through Hormuz. On 6 December the count was 2.
+
+Links:
+- Al Arabiya: https://english.alarabiya.net/News/middle-east/2026/12/04/iran-says-strait-of-hormuz-will-remain-closed-until-seven-conditions-are-met
+- Daily tracker: https://straits.live/briefs/2026-12-11
+- Background: https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+- YouTube: https://www.youtube.com/results?search_query=Strait+of+Hormuz+explained
+
+Words to learn: minority government, confidence vote, coalition arithmetic, tactical nuclear weapons, nuclear signalling, maritime chokepoint, naval blockade, energy security, continuing resolution (US budget).
+
+=====================================================
+PART 3 — TODAY'S LINKEDIN POST (Student Builder)
+=====================================================
+
+THEME: "AI just got a job title: what that means for students who build"
+
+--- POST SCRIPT (copy/paste) ---
+
+This week, AI got its own email address.
+
+Google launched "Minis": AI agents inside Workspace that get their own inbox, Drive and calendar. They're coworkers, not chatbots. You can even run Claude inside Google's agent now.
+
+At the same time, two things got much cheaper:
+→ Meta's Muse Ember 1.1 costs $0.07 per million input tokens (and it's free until Dec 15)
+→ Open models like Cohere Transcribe 2 and Kakao's 1.3B omni model run on a laptop or phone, at no cost
+
+Put those together: AI that does the work + AI that's almost free = the best time ever to build as a student.
+
+What I'm building/exploring this weekend 👇
+1. An offline lecture assistant: record, transcribe and summarise lectures on my laptop, no cloud and no subscription.
+2. A "Mini" for my college society: it handles the inbox, schedules events and drafts the weekly newsletter.
+3. A cost tracker that sends each task to the cheapest model that can handle it, so student projects don't burn through API credits.
+
+My takeaway: the advantage isn't access to AI anymore. Everyone has that. It's knowing how to give AI a job, the right permissions and a budget.
+
+🌍 Today's 3 geopolitical takeaways
+1. Israel's new government passed with only 58 of 120 votes. Eisenkot took office without a majority, thanks to abstentions and an Arab party voting in favour.
+2. Putin's year-end "Direct Line" ran about 4 hours. It's as much a message to Russians as to the West, and it gave no end date for the war.
+3. Before the crisis, about 85 ships a day sailed through the Strait of Hormuz. On Dec 6 the count was 2. One chokepoint is pushing up fuel and food prices worldwide.
+
+Builders who understand both tech and the world will spot the biggest opportunities.
+
+Which of the 3 builds should I share first? 👇
+
+#AI #StudentBuilder #BuildInPublic #AIAgents #OpenSource #Geopolitics #Entrepreneurship
+
+--- POSTING TIPS ---
+- Hook: keep the first line ("This week, AI got its own email address.") on its own line. It's what shows before "…see more".
+- Visual: a simple 3-panel graphic (Agents / Cheap models / On-device), or a 20-second screen recording of a Hugging Face demo.
+- Post at about 8–10 am your local time, and reply to every comment in the first hour.
+- Follow-up post idea (Mon/Tue): share a working demo of idea #1 with a GitHub link. Turning "I explored" into "I shipped" is what builds a brand.
+
+--- EXTRA STARTUP/PROJECT IDEAS ---
+- AgentOps for SMBs: set up AI "Minis" for small businesses for a flat fee, with a monthly retainer for maintenance.
+- Model price router: a tiny tool that compares model costs and routes prompts to the cheapest model that's good enough (learn about LLM gateways and evals).
+- Chokepoint dashboard: one page showing Hormuz transit counts, oil prices and freight rates, a nice data project that also builds your geopolitics knowledge.
+
+=====================================================
+Caveats: Some AI details (Muse Ember pricing, Kakao benchmark scores, Gemini tier rollout) come from secondary coverage and vendor claims, so check official pages before building on them. Iran's drone claim is not independently confirmed. YouTube links are search links, so pick the most recent upload.
